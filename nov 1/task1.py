@@ -1,0 +1,10 @@
+a="obed"
+b=10
+c=1.0
+d=[1,2,3]
+e=True
+print(a,type(a))
+print(b,type(b))
+print(c,type(c))
+print(d,type(d))
+print(e,type(e))
